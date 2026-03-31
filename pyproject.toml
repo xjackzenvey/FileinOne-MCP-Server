@@ -1,0 +1,17 @@
+[project]
+name = "fileinone-mcp-server"
+version = "0.1.0"
+description = "fileinone 是用于操作本地文件的MCP服务器。"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=3.1.1",
+]
+
+
+[project.scripts]
+fileinone-mcp-server = "fileinone_mcp_server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
